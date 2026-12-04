@@ -4,7 +4,6 @@ tags:
   - English
 summary: the standard English royal order of adjectives
 ---
-![order-of-adj](order-of-adj.jpg)
 {{< center >}}
 ## **D.OSAS.COMP**
 {{< /center >}}
