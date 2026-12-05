@@ -10,3 +10,10 @@ summary: 靈魂宗師的至理名言
 當生活給了你檸檬，你就偷偷榨檸汁，驚艷了所有人。
 
 錢買不來快樂，但能買來很多很多的包子。
+
+{{< center >}} 
+Các hành pháp vô thường\
+Vì là pháp sanh diệt\
+Diệt ý niệm sanh diệt\
+Được cái vui tịch diệt
+{{< /center >}} 

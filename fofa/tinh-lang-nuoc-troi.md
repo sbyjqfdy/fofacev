@@ -7,8 +7,6 @@ summary: Bài pháp thoại được Tỳ-khưu Thanissaro (Geoffrey DeGraff) gi
 ---
 Mọi người hãy chú ý. Đừng chú ý đến người này, người kia. Hãy cảm giác như quý vị đang ngồi một mình trên núi hay trong rừng sâu đâu đó, chỉ một mình.
 
-![tinh-lang-nuoc-troi](tinh-lang-nuoc-troi.jpg)
-
 Ngay lúc này, ngồi đây, quý vị có gì? Chỉ có thân và tâm, chỉ có hai thứ này. Tất cả những gì trong khối vật chất này là “thân”. “Tâm” là cái đang biết các cảm giác và đang suy nghĩ trong hiện tại. Hai thứ này cũng được gọi là *danh* “nāma” và *sắc* “rūpa”. *Danh* là cái không có *sắc*, không có hình tướng. Tất cả các tâm hành và cảm thọ như cảm giác, tưởng, hành, thức đều là *danh*. Chúng đều vô hình. Khi mắt thấy hình sắc, những hình sắc ấy gọi là *sắc*. Sự nhận biết hình sắc gọi là *danh*. Hai thứ gọi chung là *danh* và *sắc*, hay đơn giản là thân và tâm.
 
 Phải hiểu rằng cái đang ngồi đây trong khoảnh khắc hiện tại chỉ là thân và tâm. Mọi thứ đều xuất phát từ hai thứ này. Nếu quý vị muốn có sự an lạc, đây là hai thứ duy nhất quý vị phải biết. Nhưng tâm hiện tại vẫn chưa được huấn luyện. Nó uế nhiễm. Không trong sạch. Không phải là tâm thanh tịnh. Ta phải rèn luyện nó bằng cách thực hành thiền.
