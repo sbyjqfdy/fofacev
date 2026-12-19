@@ -3,8 +3,10 @@ title: Thấy biết như thật
 date: 2026-12-19T07:51:32+07:00
 tags:
   - 靜慮
-summary: Một tin nhắn đã được xem nhưng chưa có hồi âm đôi khi đủ khiến ta nghĩ rằng người kia đang lạnh nhạt. Một lời góp ý trong cuộc họp có thể bị hiểu thành sự coi thường. Một ánh mắt thoáng qua dễ bị gán cho ý nghĩa khinh miệt, dù người đối diện hoàn toàn không có chủ ý ấy.
+summary: Trong cái thấy chỉ là cái thấy, trong cái nghe chỉ là cái nghe, trong cái cảm thọ chỉ là cái cảm thọ, trong cái nhận biết chỉ là cái nhận biết.
 ---
+Một tin nhắn đã được xem nhưng chưa có hồi âm đôi khi đủ khiến ta nghĩ rằng người kia đang lạnh nhạt. Một lời góp ý trong cuộc họp có thể bị hiểu thành sự coi thường. Một ánh mắt thoáng qua dễ bị gán cho ý nghĩa khinh miệt, dù người đối diện hoàn toàn không có chủ ý ấy.
+
 Sự việc bên ngoài chỉ diễn ra trong vài giây, nhưng câu chuyện do tâm dựng lên có thể đeo bám ta suốt nhiều giờ, thậm chí nhiều ngày.
 
 Từ một điều giản đơn, ta thêm vào đó là thành kiến, nỗi tổn thương và mong muốn bảo vệ bản thân. Từ những lớp suy diễn này khiến đời sống trở nên nặng nề và phức tạp hơn bản thân sự việc vốn có. Dẫn đến rơi vào hai thái cực thu mình hoặc phản ứng thái quá, khi đối diện với thực trạng đang vận hành liên tục trước mắt chúng ta.
