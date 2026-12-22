@@ -51,7 +51,7 @@ Phần lớn những điều ta gọi là tốt hay xấu chỉ được nhìn q
 
 Vì vậy, đừng đánh giá sự việc chỉ dựa trên cảm giác dễ chịu hay khó chịu mà chúng mang lại cho bản ngã. Hãy tự hỏi: “Tôi có thể học được gì từ điều này? Hoàn cảnh này đang dạy tôi điều gì?”.
 
-Nỗi khổ của luân hồi
+## Nỗi khổ của luân hồi
 
 Pháp quán sơ khởi thứ tư là tình trạng khổ đau của luân hồi. Dù hoàn cảnh sống của ta trông giống cõi trời hay địa ngục, nó vẫn nằm trong nhà tù luân hồi. Ta vẫn đang bị giam hãm.
 
