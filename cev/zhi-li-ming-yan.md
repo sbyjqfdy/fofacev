@@ -17,3 +17,5 @@ Vì là pháp sanh diệt\
 Diệt ý niệm sanh diệt\
 Được cái vui tịch diệt
 {{< /center >}} 
+
+鱼说只因我活在水中所以你看不到我的泪。你我一夕的相逢只为了更长久的分离。
